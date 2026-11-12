@@ -1,0 +1,10 @@
+*.py
+*.pyc
+__pycache__/
+ls_*
+ls-*
+chaveiroatual*
+rebuild*
+set_hero*
+update_images*
+parse_bairros*

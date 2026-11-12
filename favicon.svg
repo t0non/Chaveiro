@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+  <!-- Shield Background -->
+  <path d="M32 4 L54 12 C54 36 32 58 32 58 C32 58 10 36 10 12 Z" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="2.5" />
+  <!-- Key Symbol -->
+  <circle cx="32" cy="24" r="7" fill="none" stroke="url(#goldGrad)" stroke-width="3" />
+  <rect x="30.5" y="31" width="3" height="17" fill="url(#goldGrad)" rx="1.5" />
+  <rect x="33.5" y="38" width="5" height="2.5" fill="url(#goldGrad)" rx="1" />
+  <rect x="33.5" y="44" width="7" height="2.5" fill="url(#goldGrad)" rx="1" />
+  <circle cx="32" cy="24" r="3" fill="#FBBF24" />
+</svg>
+
