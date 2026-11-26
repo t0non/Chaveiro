@@ -8,3 +8,7 @@ rebuild*
 set_hero*
 update_images*
 parse_bairros*
+
+# ferramentas locais e arquivos de origem (nao usados pelo site)
+.claude/
+images/servicos/originais/

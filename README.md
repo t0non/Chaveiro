@@ -54,16 +54,16 @@ SiteChaveiroCláudio/
 ## ⚙️ Como Personalizar os Dados de Contato
 
 Os dados do negócio já vêm configurados para o **Chaveiro Cláudio** em Belo Horizonte:
-- **Telefone / WhatsApp:** `(31) 98541-4876` (limpo para links: `5531985414876`)
+- **Telefone / WhatsApp:** `(31) 99394-1719` (limpo para links: `5531993941719`)
 - **Endereço da Loja Física:** `Av. Prudente de Morais, 1481 - Loja 01 - Santo Antônio, Belo Horizonte - MG`
 
 Caso queira alterar em algum momento:
-1. No arquivo `index.html`: faça um "Localizar e Substituir" de `5531985414876` pelo novo número.
+1. No arquivo `index.html`: faça um "Localizar e Substituir" de `5531993941719` pelo novo número.
 2. No arquivo `js/script.js`: altere o objeto `CONFIG` no início do código:
    ```javascript
    const CONFIG = {
-     phoneClean: '5531985414876',
-     phoneFormatted: '(31) 98541-4876',
+     phoneClean: '5531993941719',
+     phoneFormatted: '(31) 99394-1719',
      address: 'Av. Prudente de Morais, 1481 - Loja 01 - Santo Antônio, Belo Horizonte - MG'
    };
    ```
