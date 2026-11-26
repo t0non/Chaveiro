@@ -1,5 +1,5 @@
 /**
- * Chaveiro Cláudio 24 Horas BH - Scripts Clone Chaveiro Atual
+ * Chaveiro Tupis BH 24 Horas - Scripts Clone Chaveiro Atual
  */
 
 document.addEventListener('DOMContentLoaded', () => {

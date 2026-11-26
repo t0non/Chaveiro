@@ -1,4 +1,4 @@
-# 🔑 Chaveiro Cláudio 24 Horas BH - Site Otimizado para SEO Local & Alta Conversão
+# 🔑 Chaveiro Tupis BH 24 Horas - Site Otimizado para SEO Local & Alta Conversão
 
 Este site foi arquitetado após uma análise profunda dos principais sites concorrentes de chaveiro de **Belo Horizonte** (como *Chaveiro Xavier*, *Chaveiro HB*, *Chaveiro 24h BH*, *Chaveiro Savassi Car* e *Chaveiro Pio XII*). O resultado é uma solução de **altíssima performance, Core Web Vitals 100/100, SEO Local avançado e foco obsessivo em conversão de emergência**.
 
@@ -28,7 +28,7 @@ Este site foi arquitetado após uma análise profunda dos principais sites conco
    - **Seção Especializada em Automotivo Premium:**
      - Destaque para carros nacionais e importados (BMW, Audi, Mercedes, Volvo, Land Rover, Porsche, etc.).
      - Chaves de presença (Smart Key / Start-Stop), canivete e transponder codificado.
-   - **Tabela Comparativa:** *"Chaveiro Cláudio vs Chaveiro Amador"* (reforçando credibilidade e eliminando receio de arrombamento).
+   - **Tabela Comparativa:** *"Chaveiro Tupis BH vs Chaveiro Amador"* (reforçando credibilidade e eliminando receio de arrombamento).
    - **Prova Social / Google Reviews:** Avaliações 4.9 estrelas com bairros reais de BH.
    - **Sticky Mobile Action Bar:** Botões fixos de *Ligar Agora* e *WhatsApp 24h* que acompanham a rolagem na tela do celular.
 
@@ -37,7 +37,7 @@ Este site foi arquitetado após uma análise profunda dos principais sites conco
 ## 📁 Estrutura de Arquivos
 
 ```text
-SiteChaveiroCláudio/
+SiteChaveiroTupis/
 ├── index.html          # Página principal completa, semântica e estruturada
 ├── favicon.svg         # Favicon em vetor SVG moderno de alta resolução
 ├── robots.txt          # Diretrizes para os robôs do Google e Bing
@@ -53,7 +53,7 @@ SiteChaveiroCláudio/
 
 ## ⚙️ Como Personalizar os Dados de Contato
 
-Os dados do negócio já vêm configurados para o **Chaveiro Cláudio** em Belo Horizonte:
+Os dados do negócio já vêm configurados para o **Chaveiro Tupis BH** em Belo Horizonte:
 - **Telefone / WhatsApp:** `(31) 99394-1719` (limpo para links: `5531993941719`)
 - **Endereço da Loja Física:** `Av. Prudente de Morais, 1481 - Loja 01 - Santo Antônio, Belo Horizonte - MG`
 
@@ -76,9 +76,9 @@ Você pode hospedar este site de forma 100% gratuita ou em qualquer hospedagem t
 
 ### Opção 1: Netlify ou Vercel (Recomendado - Grátis e Ultrarrápido)
 1. Crie uma conta gratuita em [Netlify](https://www.netlify.com) ou [Vercel](https://vercel.com).
-2. Arraste a pasta `SiteChaveiroCláudio` para a área de deploy do painel.
+2. Arraste a pasta `SiteChaveiroTupis` para a área de deploy do painel.
 3. Seu site estará no ar em 10 segundos com certificado SSL HTTPS automático!
-4. Conecte seu domínio próprio (ex: `chaveiroclaudiobh.com.br`).
+4. Conecte seu domínio próprio (ex: `www.chaveirotupisbh.com.br`).
 
 ### Opção 2: Hospedagem Tradicional (Hostinger, Locaweb, cPanel)
 1. Acesse o Gerenciador de Arquivos do seu cPanel.
@@ -92,7 +92,7 @@ Você pode hospedar este site de forma 100% gratuita ou em qualquer hospedagem t
 Para garantir a primeira posição nas buscas *"chaveiro 24 horas bh"* e no Google Maps:
 
 1. **Google Meu Negócio (Perfil da Empresa):**
-   - Nome: `Chaveiro Cláudio 24 Horas BH`
+   - Nome: `Chaveiro Tupis BH 24 Horas`
    - Categoria Primária: `Chaveiro`
    - Categorias Secundárias: `Serviço de chaveiro de emergência`, `Reparo de fechaduras`.
    - Área de cobertura: Selecione todas as regiões de BH (Savassi, Lourdes, Buritis, Pampulha, Centro-Sul, etc.) e Nova Lima.
