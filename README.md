@@ -12,7 +12,7 @@ Este site foi arquitetado após uma análise profunda dos principais sites conco
 
 2. **SEO Local Belo Horizonte Completo (Google Top Ranking)**
    - **JSON-LD Schema.org Duplo:**
-     - `Locksmith` / `LocalBusiness` / `EmergencyService`: com coordenadas geográficas exatas (-19.943549, -43.945209), horário 24/7, telefone direto e catálogo de serviços.
+     - `Locksmith` / `LocalBusiness` / `EmergencyService`: com endereço completo, horário 24/7, telefone direto e catálogo de serviços.
      - `FAQPage`: Perguntas frequentes estruturadas para o Google exibir o **Rich Snippet de acordeão** direto na página de resultados de busca (aumentando absurdamente o CTR).
    - **Metatags Geográficas:** `geo.region: BR-MG`, `geo.placename: Belo Horizonte`, `ICBM`.
    - **OpenGraph & Twitter Cards:** prévias automáticas no WhatsApp e redes sociais.
@@ -55,7 +55,7 @@ SiteChaveiroTupis/
 
 Os dados do negócio já vêm configurados para o **Chaveiro Tupis BH** em Belo Horizonte:
 - **Telefone / WhatsApp:** `(31) 99394-1719` (limpo para links: `5531993941719`)
-- **Endereço da Loja Física:** `Av. Prudente de Morais, 1481 - Loja 01 - Santo Antônio, Belo Horizonte - MG`
+- **Endereço da Loja Física:** `Rua dos Tupis, 449 - Centro, Belo Horizonte - MG, 30190-060`
 
 Caso queira alterar em algum momento:
 1. No arquivo `index.html`: faça um "Localizar e Substituir" de `5531993941719` pelo novo número.
@@ -64,7 +64,7 @@ Caso queira alterar em algum momento:
    const CONFIG = {
      phoneClean: '5531993941719',
      phoneFormatted: '(31) 99394-1719',
-     address: 'Av. Prudente de Morais, 1481 - Loja 01 - Santo Antônio, Belo Horizonte - MG'
+     address: 'Rua dos Tupis, 449 - Centro, Belo Horizonte - MG, 30190-060'
    };
    ```
 
